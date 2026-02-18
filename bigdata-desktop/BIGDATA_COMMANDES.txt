@@ -1,0 +1,111 @@
+═══════════════════════════════════════════════════════════════
+   📊 INSERTION MASSIVE DE DONNÉES - BIG DATA MODULE
+═══════════════════════════════════════════════════════════════
+
+🎯 Ce script va insérer 19 000 lignes de données dans PostgreSQL !
+
+📈 DONNÉES INSÉRÉES :
+   • 6 000 produits (50+ catégories)
+   • 1 000 utilisateurs  
+   • 3 000 commandes
+   • ~9 000 articles de commandes
+   ────────────────────────────
+   = ~19 000 LIGNES AU TOTAL ! 🚀
+
+
+───────────────────────────────────────────────────────────────
+  🔧 ÉTAPE 1 : Initialiser la base de données
+───────────────────────────────────────────────────────────────
+
+Ouvrez PowerShell et tapez :
+
+cd Desktop\MesApplications\desktop-ecomemrce\bigdata-desktop
+npm run init-all
+
+✅ Attendez : "Base de données initialisée"
+
+
+───────────────────────────────────────────────────────────────
+  📊 ÉTAPE 2 : Insérer les données massives (BIG DATA)
+───────────────────────────────────────────────────────────────
+
+Puis tapez :
+
+npm run bigdata
+
+⏳ IMPORTANT : Cela prend 2-5 minutes (19 000 lignes !)
+⚠️ NE FERMEZ PAS PowerShell pendant l'insertion !
+
+✅ Succès : Vous verrez un tableau avec les statistiques
+
+
+───────────────────────────────────────────────────────────────
+  🚀 ÉTAPE 3 : Lancer l'application
+───────────────────────────────────────────────────────────────
+
+FENÊTRE 1 - Serveur :
+npm run server
+
+FENÊTRE 2 - Application :
+npm start
+
+
+═══════════════════════════════════════════════════════════════
+  📊 RÉSULTAT ATTENDU
+═══════════════════════════════════════════════════════════════
+
+Après npm run bigdata, vous devriez voir :
+
+   👥 Utilisateurs     : 1000
+   📦 Produits         : 6000  
+   🛒 Commandes        : 3000
+   📋 Articles vendus  : ~9000
+   💰 Revenu total     : XXX XXX €
+   
+   📈 TOTAL LIGNES     : ~19000
+
+
+═══════════════════════════════════════════════════════════════
+  ❗ EN CAS DE PROBLÈME
+═══════════════════════════════════════════════════════════════
+
+"relation does not exist"
+➜ Lancez d'abord : npm run init-all
+
+"out of memory"  
+➜ Fermez les autres applications
+➜ Redémarrez PostgreSQL (ouvrez pgAdmin)
+
+Le script prend + de 10 minutes
+➜ C'est normal sur PC ancien
+➜ Vérifiez l'espace disque disponible (besoin : 300 MB)
+
+"Cannot connect"
+➜ Vérifiez .env (mot de passe correct ?)
+➜ PostgreSQL est lancé ? (ouvrez pgAdmin)
+
+
+═══════════════════════════════════════════════════════════════
+  💡 POUR VOTRE PROF
+═══════════════════════════════════════════════════════════════
+
+Montrez-lui :
+✅ Les 19 000 lignes insérées (commande npm run bigdata)
+✅ L'application avec 6000 produits visibles  
+✅ Le dashboard admin avec toutes les statistiques
+✅ Les index de performance (expliqués dans database/schema.sql)
+✅ Des requêtes SQL complexes (dans BIGDATA_INSERTION.md)
+
+
+═══════════════════════════════════════════════════════════════
+  📚 DOCUMENTATION COMPLÈTE
+═══════════════════════════════════════════════════════════════
+
+Guide détaillé : BIGDATA_INSERTION.md
+
+Requêtes SQL d'exemple, explications, et plus encore !
+
+
+═══════════════════════════════════════════════════════════════
+Bon courage pour votre module Big Data ! 🎓
+═══════════════════════════════════════════════════════════════

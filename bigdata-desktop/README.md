@@ -23,6 +23,17 @@ Ce guide explique **étape par étape** comment :
 - 📖 [RAILWAY_SETUP.md](RAILWAY_SETUP.md) - Configuration avec Railway (cloud)
 - 📖 [GUIDE_SIMPLE.md](GUIDE_SIMPLE.md) - Guide simplifié
 
+### 🎓 **Pour les projets Big Data :**
+**📊 [BIGDATA_INSERTION.md](BIGDATA_INSERTION.md)** ← **Guide d'insertion massive de données**
+
+Ce guide permet d'insérer **19 000 lignes** de données :
+- ✅ 6 000 produits (50+ catégories)
+- ✅ 1 000 utilisateurs
+- ✅ 3 000 commandes
+- ✅ ~9 000 articles de commandes
+
+**Commande simple :** `npm run bigdata`
+
 ---
 
 ## 📋 Fonctionnalités

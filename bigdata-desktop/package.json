@@ -9,6 +9,7 @@
     "init": "node scripts/init-database.js",
     "setup": "node scripts/create-admin.js",
     "init-all": "npm run init && npm run setup",
+    "bigdata": "node scripts/insert-big-data.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
