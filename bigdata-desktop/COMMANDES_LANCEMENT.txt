@@ -1,0 +1,81 @@
+═══════════════════════════════════════════════════════════════
+   🚀 COMMANDES POUR LANCER L'APPLICATION E-COMMERCE
+═══════════════════════════════════════════════════════════════
+
+📍 IMPORTANT : Vous devez ouvrir 2 fenêtres PowerShell !
+
+───────────────────────────────────────────────────────────────
+  FENÊTRE 1 : Lancer le serveur backend
+───────────────────────────────────────────────────────────────
+
+1. Ouvrez PowerShell
+2. Copiez-collez ces commandes :
+
+cd Desktop\MesApplications\desktop-ecomemrce\bigdata-desktop
+npm run server
+
+✅ Vous devez voir : "Serveur démarré sur le port 3000"
+
+⚠️ NE FERMEZ PAS cette fenêtre !
+
+
+───────────────────────────────────────────────────────────────
+  FENÊTRE 2 : Lancer l'application Electron
+───────────────────────────────────────────────────────────────
+
+1. Ouvrez une NOUVELLE fenêtre PowerShell
+2. Copiez-collez ces commandes :
+
+cd Desktop\MesApplications\desktop-ecomemrce\bigdata-desktop
+npm start
+
+✅ L'application s'ouvre automatiquement !
+
+
+═══════════════════════════════════════════════════════════════
+  📋 COMPTES DE TEST
+═══════════════════════════════════════════════════════════════
+
+👤 Compte Utilisateur (client)
+Email    : user@ecommerce.com
+Mot de passe : user123
+
+👑 Compte Administrateur
+Email    : admin@ecommerce.com
+Mot de passe : admin123
+
+
+═══════════════════════════════════════════════════════════════
+  ❗ EN CAS DE PROBLÈME
+═══════════════════════════════════════════════════════════════
+
+🔴 "Cannot connect to database"
+➜ Ouvrez pgAdmin pour démarrer PostgreSQL
+➜ Vérifiez votre mot de passe dans le fichier .env
+
+🔴 "Port 3000 already in use"
+➜ Fermez toutes les fenêtres PowerShell
+➜ Relancez les commandes
+
+🔴 Page blanche dans l'application
+➜ Vérifiez que le serveur (FENÊTRE 1) est bien lancé
+➜ Vous devez voir "Serveur démarré sur le port 3000"
+
+🔴 "npm n'est pas reconnu"
+➜ Redémarrez votre PC
+➜ Node.js n'est peut-être pas installé correctement
+
+
+═══════════════════════════════════════════════════════════════
+  💡 ASTUCE
+═══════════════════════════════════════════════════════════════
+
+Copiez ce fichier sur votre Bureau pour y accéder rapidement !
+
+Clic droit sur ce fichier → Copier
+Clic droit sur le Bureau → Coller
+
+
+═══════════════════════════════════════════════════════════════
+Besoin d'aide ? Consultez GUIDE_INSTALLATION_LOCAL.md
+═══════════════════════════════════════════════════════════════

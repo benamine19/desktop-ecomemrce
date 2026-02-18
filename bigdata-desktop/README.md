@@ -2,6 +2,29 @@
 
 Application desktop e-commerce complète construite avec **Electron**, **Express**, et **PostgreSQL**.
 
+---
+
+## 🚀 Guides d'Installation
+
+### 👉 **NOUVEAU** : Installation Locale (PostgreSQL sur votre PC)
+**📖 [GUIDE_INSTALLATION_LOCAL.md](GUIDE_INSTALLATION_LOCAL.md)** ← **Guide complet pour débutants**
+
+Ce guide explique **étape par étape** comment :
+- ✅ Installer tous les logiciels nécessaires (Node.js, PostgreSQL, Git)
+- ✅ Télécharger et configurer le projet
+- ✅ Créer la base de données locale
+- ✅ Lancer l'application
+- ✅ Résoudre les problèmes courants
+
+**Parfait si vous découvrez le développement !**
+
+### Autres guides disponibles :
+- 📖 [QUICKSTART.md](QUICKSTART.md) - Démarrage rapide (utilisateurs avancés)
+- 📖 [RAILWAY_SETUP.md](RAILWAY_SETUP.md) - Configuration avec Railway (cloud)
+- 📖 [GUIDE_SIMPLE.md](GUIDE_SIMPLE.md) - Guide simplifié
+
+---
+
 ## 📋 Fonctionnalités
 
 ### Utilisateurs
